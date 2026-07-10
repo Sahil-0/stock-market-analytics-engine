@@ -36,6 +36,18 @@ The project demonstrates software engineering best practices through object-orie
 
 ---
 
+## Dataset
+
+The project uses historical stock market index datasets stored in the `csv-data` directory.
+
+Example datasets:
+- National Stock Exchange (NSE) historical data
+- Learnapp weekly historical data
+
+These datasets are used for CSV ingestion, append new data, validation, and aggregation workflows.
+
+---
+
 ## Technologies Used
 
 | Technology                  | Purpose                                      |
@@ -56,11 +68,10 @@ The project demonstrates software engineering best practices through object-orie
 stock-market-analytics-engine/
 │
 ├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   └── resources/
-│   └── test/
-│       └── java/
+│
+├── csv-data/
+│   ├── NSE/
+│   └── LEARNAPP_server.csv
 │
 ├── pom.xml
 ├── README.md
