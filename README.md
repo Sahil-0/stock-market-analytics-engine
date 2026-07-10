@@ -1,4 +1,4 @@
-# í³ˆ Stock Market Analytics Engine
+# Stock Market Analytics Engine
 
 A modular Java Maven application for processing, validating, aggregating, and analyzing historical stock market index data.
 
